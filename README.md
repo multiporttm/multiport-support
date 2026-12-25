@@ -149,6 +149,17 @@ Push subscriptions are stored in the `push_subscriptions` D1 table
 (`migrations/0003_push.sql`); a subscription that a push service reports as
 gone (404/410) is pruned automatically the next time a notification is sent.
 
+## Typeface
+
+Text uses the OS's native system font on Apple devices (`-apple-system` /
+`BlinkMacSystemFont`, i.e. San Francisco), and a self-hosted copy of
+[Inter](https://rsms.me/inter/) everywhere else — no Google Fonts or other
+third-party font CDN involved. The font file lives at
+`public/fonts/Inter-Variable.woff2` (a single variable-weight, latin-subset
+build via [Fontsource](https://fontsource.org/)); its license
+(SIL OFL 1.1 — separate from this project's own MPL-2.0 license) is at
+`public/fonts/Inter-LICENSE.txt`.
+
 ## License
 
 Licensed under the [Mozilla Public License 2.0](LICENSE) (MPL-2.0). MPL is a

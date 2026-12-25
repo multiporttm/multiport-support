@@ -2,6 +2,15 @@
  * License, v. 2.0. If a copy of the MPL was not distributed with this
  * file, You can obtain one at http://mozilla.org/MPL/2.0/. */
 
+/* Self-hosted Inter (variable font, latin subset); see public/fonts/Inter-LICENSE.txt (SIL OFL 1.1). */
+@font-face {
+  font-family: "Inter Variable";
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url("/fonts/Inter-Variable.woff2") format("woff2-variations");
+}
+
 :root {
   --bg: #0a0a0f;
   --surface: #15151f;
@@ -31,7 +40,7 @@ html, body {
 
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter Variable", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   background: var(--bg);
   color: var(--text);
   -webkit-font-smoothing: antialiased;
@@ -410,7 +419,7 @@ label {
 }
 
 input[type="text"], input[type="password"], textarea {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter Variable", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   font-size: 14px;
   padding: 10px 12px;
   border: 1px solid var(--border);
